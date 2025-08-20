@@ -1,0 +1,31 @@
+.category {
+  height: 65px;
+
+  &-wrapper {
+    display: flex;
+  }
+
+  &__lists {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 21px;
+    overflow: auto;
+
+    li {
+      padding: 23px;
+      font-size: 14px;
+      color: #768088;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .category {
+    &__lists {
+      li {
+        font-size: 12px;
+      }
+    }
+  }
+}

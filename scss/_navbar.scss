@@ -1,0 +1,38 @@
+.header {
+  color: white;
+  height: 74px;
+  position: fixed;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 0;
+
+  &__lists {
+    display: flex;
+    gap: 40px;
+  }
+
+  &__logo {
+    font-weight: 400;
+    font-size: 26px;
+  }
+
+  &__menu {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    &__lists {
+      display: none;
+    }
+    &__menu {
+      display: block;
+    }
+  }
+}
